@@ -1,0 +1,101 @@
+/* Wrapper */
+.login-wrapper {
+  width: 800px;
+  height: 350px;
+  background: white;
+  display: flex;
+  border-radius: 10px;
+  margin: 100px auto;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Blue Left Section */
+.left-panel {
+  width: 40%;
+  background: #007bff;
+  border-radius: 10px 0 0 10px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.left-image {
+  width: 150px;
+}
+
+/* Right Section */
+.right-panel {
+  width: 60%;
+  padding: 40px;
+}
+
+.right-panel h2 {
+  color: #e65100;
+  margin-bottom: 20px;
+}
+
+.input-box {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  outline: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 10px;
+  background: #007bff;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  margin-top: 5px;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.login-btn:hover {
+  background: #0062cc;
+}
+
+.forgot {
+  margin-top: 10px;
+  font-size: 13px;
+  color: gray;
+}
+
+.register {
+  margin-top: 5px;
+  font-size: 13px;
+}
+
+.register span {
+  color: #007bff;
+  cursor: pointer;
+}
+
+.hotel-title {
+  font-size: 28px;
+  font-weight: bold;
+  color: #d35400; /* warm orange hotel color */
+  margin-bottom: 5px;
+  font-family: "Georgia", serif;
+}
+
+.hotel-subtitle {
+  font-size: 22px;
+  font-weight: 600;
+  color: #d35400;
+  margin-bottom: 25px;
+}
+.left-panel {
+  width: 40%;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+
+  background-image: url("https://images.pexels.com/photos/35039304/pexels-photo-35039304.jpeg");
+  background-size: cover;         /* Fill the whole box */
+  background-position: center;    /* Center crop */
+  background-repeat: no-repeat;
+}
